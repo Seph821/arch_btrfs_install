@@ -57,8 +57,7 @@ lsblk
 mkfs.fat -F32 /dev/vda1
 
 # 20. make file system for vda2
-mkswap /dev/vda2 
-Seph — 8/17/25, 11:07 AM
+mkswap /dev/vda2
 
 # 21. enable swap
 swapon /dev/vda2
